@@ -1,5 +1,8 @@
+#include <stdio.h>
+#include <windows.h>
 #include "../include/list_graph.h"
 int main(){
+    SetConsoleOutputCP(CP_UTF8);
     ListGraph g;
     initListGraph(&g);
     int op;
